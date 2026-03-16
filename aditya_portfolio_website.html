@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aditya Bagadi | Software Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#0b1120;
+color:#e2e8f0;
+line-height:1.6
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(11,17,32,.9);
+backdrop-filter:blur(10px);
+display:flex;
+justify-content:space-between;
+padding:18px 10%;
+z-index:1000
+}
+
+nav a{
+color:#cbd5f5;
+text-decoration:none;
+margin-left:25px;
+font-size:14px
+}
+
+nav a:hover{color:#38bdf8}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:flex-start;
+padding:0 10%;
+background:radial-gradient(circle at top,#1e293b,#020617)
+}
+
+.hero h1{
+font-size:60px;
+margin:0;
+font-weight:700
+}
+
+.hero span{
+color:#38bdf8
+}
+
+.hero p{
+max-width:600px;
+color:#94a3b8;
+margin-top:20px
+}
+
+.buttons{
+margin-top:30px
+}
+
+.btn{
+padding:12px 26px;
+border-radius:8px;
+text-decoration:none;
+font-weight:500;
+margin-right:15px;
+display:inline-block
+}
+
+.primary{background:#38bdf8;color:#020617}
+.secondary{border:1px solid #38bdf8;color:#38bdf8}
+
+.primary:hover{background:#0ea5e9}
+.secondary:hover{background:#38bdf8;color:#020617}
+
+section{
+padding:100px 10%;
+max-width:1300px;
+margin:auto
+}
+
+h2{
+font-size:34px;
+margin-bottom:40px
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px
+}
+
+.card{
+background:#1e293b;
+padding:28px;
+border-radius:14px;
+transition:.3s;
+border:1px solid transparent
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:#38bdf8;
+box-shadow:0 15px 40px rgba(0,0,0,.5)
+}
+
+.skills span{
+display:inline-block;
+background:#334155;
+padding:8px 14px;
+border-radius:20px;
+margin:6px;
+font-size:13px
+}
+
+.project{
+background:#1e293b;
+padding:28px;
+border-radius:14px;
+margin-bottom:25px;
+transition:.3s
+}
+
+.project:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 35px rgba(0,0,0,.45)
+}
+
+.project h3{margin-top:0}
+
+.timeline{
+border-left:2px solid #334155;
+padding-left:30px
+}
+
+.timeline-item{
+margin-bottom:30px
+}
+
+.contact-box{
+background:#1e293b;
+padding:40px;
+border-radius:14px;
+text-align:center
+}
+
+.contact-box a{
+color:#38bdf8;
+text-decoration:none
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#020617;
+color:#64748b
+}
+
+@media(max-width:800px){
+.hero h1{font-size:40px}
+nav{padding:15px 6%}
+section{padding:80px 6%}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div><strong>Aditya</strong></div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Hi, I'm <span>Aditya Bagadi</span></h1>
+<p>
+IT Engineer and Full‑Stack Developer based in the UK. I specialize in building scalable web applications, solving infrastructure problems, and creating efficient technical solutions.
+</p>
+
+<div class="buttons">
+<a class="btn primary" href="#projects">View Projects</a>
+<a class="btn secondary" href="#contact">Contact Me</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+MSc Advanced Computer Science graduate from Swansea University with experience in IT infrastructure support and full‑stack web development. I have worked in high‑pressure production environments providing technical support while also developing modern web applications using React, Node.js and Python.
+</p>
+
+<p>
+I enjoy building real-world solutions, exploring emerging technologies, and collaborating with teams to solve complex technical challenges.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Technical Skills</h2>
+<div class="card skills">
+<span>Python</span>
+<span>JavaScript</span>
+<span>Java</span>
+<span>C</span>
+<span>C++</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>React.js</span>
+<span>Node.js</span>
+<span>Flask</span>
+<span>MySQL</span>
+<span>MongoDB</span>
+<span>Firebase</span>
+<span>Git</span>
+<span>Arduino</span>
+</div>
+</section>
+
+<section id="experience">
+<h2>Work Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>IT Engineer</h3>
+<p><strong>Dunbia Cross Hands</strong> | Nov 2024 – Present</p>
+<p>
+Providing first and second line IT support across production environments. Diagnosing system issues, maintaining operational infrastructure and supporting teams across logistics, planning and management systems.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Web Developer Intern</h3>
+<p><strong>Comtranse Technology</strong> | Mar 2022 – Jul 2023</p>
+<p>
+Developed full‑stack applications using React.js and Node.js while building responsive user interfaces and optimizing MySQL databases.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Junior Web Developer Intern</h3>
+<p><strong>Wolfox Services</strong> | Jan 2025 – Mar 2025</p>
+<p>
+Supported front‑end feature development and assisted with React components, Node.js backend logic and database integration.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Dynamic Computing Education Resource Hub</h3>
+<p>
+Full‑stack web platform built using Flask, React.js and MongoDB. Features an AI powered quiz generator that extracts questions from PowerPoint slides using NLP and delivers interactive classroom quizzes.
+</p>
+</div>
+
+<div class="project">
+<h3>Smart Door Lock System (Published Research)</h3>
+<p>
+IoT security system using Arduino, ESP8266 and Firebase allowing remote smartphone access with multi‑factor authentication including keypad patterns, mobile credentials and biometric verification.
+</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<div class="contact-box">
+<p><strong>Email</strong></p>
+<p><a href="mailto:Adityabagadi0402@gmail.com">Adityabagadi0402@gmail.com</a></p>
+
+<p><strong>Phone</strong></p>
+<p>+44 7393 078191</p>
+
+<p><strong>Location</strong></p>
+<p>Wales, United Kingdom</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Aditya Bagadi • Software Engineer Portfolio</p>
+</footer>
+
+</body>
+</html>
